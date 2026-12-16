@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-I am a Flutter Software Engineer with a background in Computer Science & Engineering, focused on building scalable, production-ready mobile applications. I specialize in structuring maintainable codebases using Clean Architecture, BLoC, and RESTful APIs, backed by strong fundamentals in Data Structures & Algorithms sharpened through regular problem-solving on LeetCode.
+I am a Flutter Software Engineer with a background in Computer Science & Engineering, focused on building scalable, production-ready mobile applications. I specialize in structuring maintainable codebases using Clean Architecture, BLoC, and RESTful APIs, with hands-on experience integrating Firebase, Supabase, and local storage solutions to deliver complete, end-to-end user experiences.
 
 - 🔭 **Currently building:** [Blog App](https://github.com) — a full-featured mobile blogging platform
 - 🤝 **Open to collaborate on:** [Ulearning App](https://github.com) & open-source Flutter projects
