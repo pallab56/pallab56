@@ -33,7 +33,7 @@ I am a Flutter Software Engineer with a background in Computer Science & Enginee
 | Category | Technologies & Concepts |
 | :--- | :--- |
 | **Languages** | Dart (OOP, Null Safety, Async/Await, Streams), C, C++, Python (Basic), Java (Basic) |
-| **Framework & UI** | Flutter SDK, Material Design, Cupertino Widgets, Responsive & Adaptive UI |
+| **Framework & UI** | Flutter SDK, Responsive & Adaptive UI, Custom Widgets, Material & Cupertino |
 | **State Management** | BLoC, Cubit, Provider, Riverpod (Basic) |
 | **Architecture & Patterns** | Clean Architecture, MVC / MVVM, Dependency Injection, SOLID Principles |
 | **Backend & Databases** | Firebase (Authentication, Cloud Firestore, FCM Push Notifications), Supabase |
