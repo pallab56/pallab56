@@ -11,6 +11,10 @@
   <a href="https://leetcode.com" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="28" width="36" />
   </a>
+               
+  <!-- 
+  leetcode problem solving info on about summary
+  I am a Flutter Software Engineer with a background in Computer Science & Engineering, focused on building scalable, production-ready mobile applications. I specialize in structuring maintainable codebases using Clean Architecture, BLoC, and RESTful APIs, backed by strong fundamentals in Data Structures & Algorithms sharpened through regular problem-solving on LeetCode. -->
 </p>
 
 ---
