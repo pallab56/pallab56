@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pallab</h1>
-<h3 align="center">Cross-Platform App Developer | Turning Ideas into Flutter Apps</h3>
+<h3 align="center">Software Engineer (Flutter) | Clean Architecture & BLoC</h3>
 
 <p align="center">
   <a href="https://linkedin.com" target="_blank">
