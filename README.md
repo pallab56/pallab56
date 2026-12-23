@@ -38,7 +38,7 @@ I am a Flutter Software Engineer with a background in Computer Science & Enginee
 | **Architecture & Patterns** | Clean Architecture, MVC / MVVM, Dependency Injection, SOLID Principles |
 | **Backend & Databases** | Firebase (Authentication, Cloud Firestore, FCM Push Notifications), Supabase |
 | **Local Storage** | SQLite (sqflite), Hive, Shared Preferences |
-| **API & Networking** | RESTful APIs, JSON Serialization, Dio, HTTP, Postman |
+| **API & Networking** | RESTful APIs, JSON Serialization, HTTP, Postman |
 | **Developer Tools** | Git, GitHub, VS Code, Android Studio, Figma |
 
 ---
